@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name" : "Story Book",
+    "titel" : "Lorem ipsum dolor sit amet amet consectetur adipisicing elit. Architecto",
+    "category" : "free",
+    "Price" :0,
+    "image" : "https://i.pinimg.com/736x/55/03/21/550321fe042d412b1d7cd9a927dc9d77.jpg"
+  },
+   {
+    "id": 2,
+    "name" : "Sports Book",
+    "titel" : "Lorem ipsum dolor sit amet amet consectetur adipisicing elit. Architecto",
+    "category" : "paid",
+    "Price" :110,
+    "image" : "https://i.pinimg.com/736x/55/03/21/550321fe042d412b1d7cd9a927dc9d77.jpg"
+  },
+   {
+    "id": 3,
+    "name" : "Commedy Book",
+    "titel" : "Lorem ipsum dolor sit amet amet consectetur adipisicing elit. Architecto",
+    "category" : "free",
+    "Price" :0,
+    "image" : "https://i.pinimg.com/736x/55/03/21/550321fe042d412b1d7cd9a927dc9d77.jpg"
+  },
+   {
+    "id": 4,
+    "name" : "Entitenment Book",
+    "titel" : "Lorem ipsum dolor sit amet amet consectetur adipisicing elit. Architecto",
+    "category" : "paid",
+    "Price" :50,
+    "image" : "https://i.pinimg.com/736x/55/03/21/550321fe042d412b1d7cd9a927dc9d77.jpg"
+  },
+   {
+    "id": 5,
+    "name" : "Football Book",
+    "titel" : "Lorem ipsum dolor sit amet amet consectetur adipisicing elit. Architecto",
+    "category" : "paid",
+    "Price" :230,
+    "image" : "https://i.pinimg.com/736x/55/03/21/550321fe042d412b1d7cd9a927dc9d77.jpg"
+  },
+   {
+    "id": 6,
+    "name" : "Bangla Book",
+    "titel" : "Lorem ipsum dolor sit amet amet consectetur adipisicing elit. Architecto",
+    "category" : "free",
+    "Price" :0,
+    "image" : "https://i.pinimg.com/736x/55/03/21/550321fe042d412b1d7cd9a927dc9d77.jpg"
+  },
+   {
+    "id": 7,
+    "name" : "English Book",
+    "titel" : "Lorem ipsum dolor sit amet amet consectetur adipisicing elit. Architecto",
+    "category" : "free",
+    "Price" :0,
+    "image" : "https://i.pinimg.com/736x/55/03/21/550321fe042d412b1d7cd9a927dc9d77.jpg"
+  },
+   {
+    "id": 8,
+    "name" : "Hindi Book",
+    "titel" : "Lorem ipsum dolor sit amet amet consectetur adipisicing elit. Architecto",
+    "category" : "free",
+    "Price" :0,
+    "image" : "https://i.pinimg.com/736x/55/03/21/550321fe042d412b1d7cd9a927dc9d77.jpg"
+  },
+   {
+    "id": 9,
+    "name" : "Fighter Book",
+    "titel" : "Lorem ipsum dolor sit amet amet consectetur adipisicing elit. Architecto",
+    "category" : "paid",
+    "Price" :1160,
+    "image" : "https://i.pinimg.com/736x/55/03/21/550321fe042d412b1d7cd9a927dc9d77.jpg"
+  },
+   {
+    "id": 10,
+    "name" : "Gmy Book",
+    "titel" : "Lorem ipsum dolor sit amet amet consectetur adipisicing elit. Architecto",
+    "category" : "paid",
+    "Price" :3220,
+    "image" : "https://i.pinimg.com/736x/55/03/21/550321fe042d412b1d7cd9a927dc9d77.jpg"
+  }
+]
